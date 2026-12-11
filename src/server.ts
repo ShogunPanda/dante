@@ -140,7 +140,13 @@ export async function localServer(options?: Partial<ServerOptions>): Promise<Fas
   const root = resolve(...[staticDir, serverDir].filter(s => s))
   await mkdir(root, { recursive: true })
 
-  await server.register(fastifyStatic, { root, decorateReply: true, index: ['index.html', 'index.htm'] })
+  // Preserve dotfile serving for existing sites, including .well-known paths.
+  await server.register(fastifyStatic, {
+    root,
+    decorateReply: true,
+    index: ['index.html', 'index.htm'],
+    dotfiles: 'allow'
+  })
   server.decorate('rootDir', root)
 
   if (!isProduction) {
