@@ -1,3 +1,7 @@
+### 2026-12-11 / 3.2.1
+
+- build: Updated dependencies and preserved static file serving.
+
 ### 2026-11-02 / 3.2.0
 
 - feat: Read JSX runtime from TypeScript configuration.
