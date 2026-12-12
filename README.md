@@ -1,8 +1,5 @@
 # @perseveranza-pets/dante
 
-[![Version](https://img.shields.io/npm/v/@perseveranza-pets/dante.svg)](https://npm.im/@perseveranza-pets/dante)
-[![Dependencies](https://img.shields.io/librariesio/release/npm/@perseveranza-pets/dante)](https://libraries.io/npm/@perseveranza-pets/dante)
-
 Opinionated static site generator. Write an asynchronous build function, generate HTML with your preferred renderer, and let Dante handle CSS finalization, development watching, and local serving.
 
 https://sw.cowtech.it/dante
